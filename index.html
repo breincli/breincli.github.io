@@ -148,18 +148,19 @@
           <div><strong>6</strong><small>Mission objectives</small></div>
           <div><strong>2</strong><small>Model representations</small></div>
         </div>
-        <div class="actions">
-          <a class="button" href="https://github.com/breincli/breincli.github.io/tree/main/examples/rover">Browse B models</a>
-          <a class="button" href="assets/rover-models.zip" download>Download B models (.zip)</a>
-          
-        </div>
-        <p>Includes all eight formal model instances, stochastic profiles,
-          reward expressions and configuration files.</p>
         <p class="muted">
           Terrain data: HiRISE, NASA/JPL/University of Arizona.
           Stochastic mobility and energy parameters are
           scenario assumptions.
         </p>
+      </div>
+    </div>
+    <div class="case-downloads">
+      <p>Includes all eight formal model instances, stochastic profiles,
+        reward expressions and configuration files.</p>
+      <div class="actions">
+        <a class="button secondary" href="https://github.com/breincli/breincli.github.io/tree/main/examples/rover">Browse B models</a>
+        <a class="button" href="assets/rover-models.zip" download>Download B models (.zip)</a>
       </div>
     </div>
   </section>
@@ -179,7 +180,10 @@
         <li>GTK 4 and librsvg for optional graphical visualization on macOS and Linux.
         Windows supports headless SVG visualization.</li>
         <li>Linux ARM64 requires a ProB installation compatible with that architecture.</li>
-        <li>The libxml2 runtime for Linux headless visualization.</li>
+        <li>The libxml2 runtime for headless visualization on macOS and Linux.
+        On macOS, install it with <code>brew install libxml2</code>;
+        for graphical visualization, also install
+        <code>brew install gtk4 librsvg</code>.</li>
       </ul>
 
       <h3>Installation</h3>
@@ -224,10 +228,12 @@ $env:BREIN_THREADS = '7'
   --instance decomposed/jezero_12x12 \
   --profile Intermediaire --headless</code></pre>
 
-      <p>The SVG preview is written to
-      <code>results/Intermediaire/visc-preview.svg</code>.
-      Remove <code>--headless</code> to use graphical VisC
-      when its runtime dependencies are available.</p>
+      <p>Headless VisC generates an SVG preview of the initial state at
+      <code>results/Intermediaire/visc-preview.svg</code> and, when a
+      move is available, a second preview at
+      <code>results/Intermediaire/visc-preview.svg.step.svg</code>.
+      Remove <code>--headless</code> to open the interactive visualization
+      on macOS or Linux with the required runtime libraries installed.</p>
 
       <h3>Available configurations</h3>
       <div class="table-wrap">
