@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BReinCLI: specification-driven stochastic planning from formal B models.">
+  <title>BReinCLI — Specification-driven stochastic planning</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav class="container">
+    <a class="brand" href="#">BReinCLI</a>
+    <div class="navlinks">
+      <a href="#overview">Overview</a>
+      <a href="#downloads">Downloads</a>
+      <a href="#example">Case study</a>
+      <a href="#documentation">Documentation</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container">
+      <span class="version">Version 1.1.0</span>
+      <h1>Specification-driven<br>stochastic planning</h1>
+      <p class="lead">
+        From formal B specifications to explicit Markov decision
+        processes, optimized policies and executable mission strategies.
+      </p>
+      <div class="actions">
+        <a class="button" href="#downloads">Download BReinCLI</a>
+        <a class="button secondary" href="#documentation">Quick start</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="overview" class="container section">
+    <p class="eyebrow">Overview</p>
+    <h2>From formal models to mission policies</h2>
+    <p>
+      BReinCLI is a command-line tool for constructing and solving
+      stochastic decision models from specifications written in B.
+      It separates admissible system behaviour, probabilistic
+      dynamics and decision-making objectives.
+    </p>
+
+    <div class="pipeline">
+      <div><strong>B specifications</strong><small>ProB exploration</small></div>
+      <span>&rarr;</span>
+      <div><strong>Explicit MDP</strong><small>Stochastic profiles</small></div>
+      <span>&rarr;</span>
+      <div><strong>Policy synthesis</strong><small>Reward expressions</small></div>
+      <span>&rarr;</span>
+      <div><strong>Execution</strong><small>VisC visualization</small></div>
+    </div>
+
+    <div class="features">
+      <article>
+        <h3>Formal specifications</h3>
+        <p>Define system behaviour, invariants and operation
+        preconditions using the B method.</p>
+      </article>
+      <article>
+        <h3>Compositional construction</h3>
+        <p>Construct reachable global models by synchronizing
+        independently explored B machines.</p>
+      </article>
+      <article>
+        <h3>Stochastic modelling</h3>
+        <p>Associate probabilities with admissible outcomes
+        through configurable stochastic profiles.</p>
+      </article>
+      <article>
+        <h3>Policy synthesis</h3>
+        <p>Optimize decision-making objectives expressed in B
+        using explicit-state dynamic programming.</p>
+      </article>
+      <article>
+        <h3>Quantitative analysis</h3>
+        <p>Evaluate mission policies through probability
+        propagation and policy execution.</p>
+      </article>
+      <article>
+        <h3>Visualization</h3>
+        <p>Inspect policy executions using graphical VisC
+        or headless SVG previews.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="downloads" class="section tinted">
+    <div class="container">
+      <p class="eyebrow">Binary distribution</p>
+      <h2>Download BReinCLI 1.1.0</h2>
+      <p>Precompiled executables and a reproducible planetary-rover
+      example. No C compiler or Python environment is required
+      for the supplied example.</p>
+
+      <div class="downloads">
+        <article>
+          <h3>macOS</h3>
+          <p>Apple Silicon · ARM64</p>
+          <a class="button" href="https://github.com/breincli/breincli.github.io/releases/download/v1.1.0/BReinCLI-1.1.0-macos-arm64.tar.gz">Download .tar.gz</a>
+        </article>
+        <article>
+          <h3>Windows</h3>
+          <p>x86-64 · Headless visualization</p>
+          <a class="button" href="https://github.com/breincli/breincli.github.io/releases/download/v1.1.0/BReinCLI-1.1.0-windows-x86_64.zip">Download .zip</a>
+        </article>
+        <article>
+          <h3>Linux</h3>
+          <p>x86-64 · Ubuntu 22.04 build</p>
+          <a class="button" href="https://github.com/breincli/breincli.github.io/releases/download/v1.1.0/BReinCLI-1.1.0-linux-x86_64.tar.gz">Download .tar.gz</a>
+        </article>
+        <article>
+          <h3>Linux</h3>
+          <p>ARM64 · Ubuntu 24.04 build</p>
+          <a class="button" href="https://github.com/breincli/breincli.github.io/releases/download/v1.1.0/BReinCLI-1.1.0-linux-arm64.tar.gz">Download .tar.gz</a>
+        </article>
+      </div>
+
+      <p>
+        <a href="https://github.com/breincli/breincli.github.io/releases/download/v1.1.0/SHA256SUMS.txt">SHA-256 checksums</a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/breincli/breincli.github.io/releases/tag/v1.1.0">GitHub release</a>
+      </p>
+    </div>
+  </section>
+
+  <section id="example" class="container section">
+    <p class="eyebrow">Reproducible example</p>
+    <h2>Planetary rover mission planning</h2>
+    <div class="case-study">
+      <figure>
+        <img src="assets/jezero-48x48.svg"
+             alt="Planetary rover terrain model on a 48 by 48 grid">
+        <figcaption>Jezero terrain model — 48 × 48 grid.</figcaption>
+      </figure>
+      <div>
+        <p>
+          The supplied example investigates autonomous rover
+          missions under limited energy and uncertain mobility.
+          The rover must inspect scientific sites and return
+          to its base while respecting formal safety constraints.
+        </p>
+        <div class="metrics">
+          <div><strong>4</strong><small>Grid resolutions</small></div>
+          <div><strong>3</strong><small>Mobility profiles</small></div>
+          <div><strong>6</strong><small>Mission objectives</small></div>
+          <div><strong>2</strong><small>Model representations</small></div>
+        </div>
+        <p>
+          Monolithic and decomposed specifications are supplied
+          for grids ranging from 12 × 12 to 48 × 48.
+          Different stochastic profiles and reward expressions
+          can be evaluated without redesigning the rover's
+          admissible behaviour.
+        </p>
+        <div class="actions">
+          <a class="button" href="assets/rover-models.zip" download>Download B models (.zip)</a>
+          <a href="https://github.com/breincli/breincli.github.io/tree/main/examples/rover">Browse models and README</a>
+        </div>
+        <p>Includes all eight formal model instances, stochastic profiles,
+          reward expressions and configuration files.</p>
+        <p class="muted">
+          Terrain data: HiRISE, NASA/JPL/University of Arizona.
+          Stochastic mobility and energy parameters are
+          scenario assumptions.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="documentation" class="section tinted">
+    <div class="container">
+      <p class="eyebrow">Documentation</p>
+      <h2>Getting started</h2>
+
+      <h3>Requirements</h3>
+      <ul>
+        <li>A compatible <a href="https://prob.hhu.de/download/#latest-release">ProB CLI</a>
+        installation (version 1.16.1-final used in the experiments),
+        including its lib and stdlib directories and the Java
+        runtime required by its parser.</li>
+        <li>A compatible 64-bit operating system.</li>
+        <li>GTK 4 and librsvg for optional graphical visualization on macOS and Linux.
+        Windows supports headless SVG visualization.</li>
+        <li>Linux ARM64 requires a ProB installation compatible with that architecture.</li>
+        <li>The libxml2 runtime for Linux headless visualization.</li>
+      </ul>
+
+      <h3>Installation</h3>
+      <p>Extract the downloaded archive, open a terminal in the
+      extracted directory and configure your ProB installation.</p>
+
+      <pre><code>export PROBCLI=/absolute/path/to/ProB/probcli
+export BREIN_THREADS=7
+
+./brein --help</code></pre>
+
+      <h4>Windows (PowerShell)</h4>
+      <pre><code>$env:PROBCLI = 'C:/path/to/ProB/probcli.exe'
+$env:BREIN_THREADS = '7'
+
+.\brein.exe --help</code></pre>
+      <p>For the commands below, replace <code>./brein</code> with
+      <code>.\brein.exe</code> and enter each command on a single line
+      (without the Unix line-continuation backslashes).
+      Keep <code>--headless</code> for visualization on Windows.</p>
+
+      <h3>Run the rover example</h3>
+      <p>Start with the 12 × 12 decomposed instance.
+      Use a fresh output directory for each instance.</p>
+
+      <h4>1. Explore the formal specifications</h4>
+      <pre><code>./brein explore examples/rover results \
+  --instance decomposed/jezero_12x12</code></pre>
+
+      <h4>2. Construct the stochastic decision model</h4>
+      <pre><code>./brein import examples/rover results \
+  --instance decomposed/jezero_12x12 \
+  --profile Intermediaire</code></pre>
+
+      <h4>3. Compute a mission policy</h4>
+      <pre><code>./brein solve examples/rover results Completion \
+  --instance decomposed/jezero_12x12 \
+  --profile Intermediaire</code></pre>
+
+      <h4>4. Visualize the policy</h4>
+      <pre><code>./brein visc examples/rover results Completion \
+  --instance decomposed/jezero_12x12 \
+  --profile Intermediaire --headless</code></pre>
+
+      <p>The SVG preview is written to
+      <code>results/Intermediaire/visc-preview.svg</code>.
+      Remove <code>--headless</code> to use graphical VisC
+      when its runtime dependencies are available.</p>
+
+      <h3>Available configurations</h3>
+      <div class="table-wrap">
+        <table>
+          <tr><th>Representations</th><td>monolithic, decomposed</td></tr>
+          <tr><th>Instances</th><td>jezero_12x12, jezero_24x24,
+          jezero_32x32, jezero_48x48</td></tr>
+          <tr><th>Profiles</th><td>Favorable, Intermediaire, Degrade</td></tr>
+          <tr><th>Objectives</th><td>Completion, RiskAverse,
+          RiskAvoidance, EnergyAware, Balanced, Transverse</td></tr>
+        </table>
+      </div>
+
+      <p>Reuse an exploration for different stochastic profiles,
+      and reuse an imported MDP for different mission objectives.</p>
+
+      <h3>Other B projects</h3>
+      <p>BReinCLI also accepts other compatible B projects.
+      Custom precompiled VisC modules can be supplied through
+      the visualization configuration. B reward expressions
+      do not require a compiled reward plugin.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <strong>BReinCLI 1.1.0</strong>
+    <p>Specification-driven stochastic planning.</p>
+    <p class="muted">ProB and external libraries remain subject
+    to their respective licenses. Third-party notices are
+    included in the binary distribution.</p>
+  </div>
+</footer>
+
+</body>
+</html>

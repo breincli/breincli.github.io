@@ -1,0 +1,73 @@
+{
+  "grid": 32,
+  "parcel_side_m": 250.0,
+  "mission_placement": "V11 nominal coordinates preserved for 125 m; for 250 m scaled about original centre by factor two; hypothetical mission sites",
+  "cell_width_m": 7.8125,
+  "cells": 1024,
+  "free_cells": 1013,
+  "geometric_edges": 3968,
+  "directed_edges": 3882,
+  "obstacle_slope_threshold_deg": 20,
+  "blocked_centres": 11,
+  "disconnected_centres": 0,
+  "removed_directed_edges": 86,
+  "zone_counts": {
+    "1": 283,
+    "2": 516,
+    "3": 214
+  },
+  "manoeuvre_class_counts": {
+    "1": 756,
+    "2": 2116,
+    "3": 1010
+  },
+  "base": 837,
+  "chargers": [
+    186,
+    837,
+    858
+  ],
+  "science_order": [
+    388,
+    54,
+    571,
+    713
+  ],
+  "capacity": 200,
+  "reserve": 6,
+  "recovery_energy": 4,
+  "move_energy": 3,
+  "projected_crossing_fraction": 0.48,
+  "represented_move_wh": 21.672,
+  "represented_energy_per_projected_m_wh": 2.774016,
+  "represented_nominal_range_m": 520.8333333333334,
+  "battery_tick_pct": 0.5,
+  "energy_unit_wh": 7.224,
+  "energy_levels": 200,
+  "energy_window_wh": 1444.8,
+  "reference_power_w": 200,
+  "reference_speed_m_h": 91.83,
+  "recovery_equivalent_m": 10,
+  "reserve_fraction": 0.025,
+  "represented_reserve_fraction": 0.03,
+  "represented_recovery_fraction": 0.02,
+  "reference_energy_model": "V13 represented reference: 48% of usable window per 250 m of projected path; no per-edge rounding. Reserve and recovery retain V13 represented physical costs. Original power/speed and surface-length estimates are retained for audit only.",
+  "move_energy_histogram": {
+    "3": 3882
+  },
+  "reference_surface_energy_wh_min": 17.015253643489707,
+  "reference_surface_energy_wh_max": 17.785989554512167,
+  "monitor_percent": 95,
+  "represented_capacity_wh": 1444.8,
+  "represented_reserve_wh": 43.344,
+  "represented_recovery_wh": 28.896,
+  "max_safe_energy": 112,
+  "nominal_mission_witness_actions": 97,
+  "status": "hypothetical stochastic and resource scenarios; measured terrain only",
+  "geometry_sha256": {
+    "terrain.csv": "28553554d6e2244c6f308ceb4f32c2703c1a43f18a78434863ac9f6d3b55c12c",
+    "edges.csv": "edcfa439ba8d646ee32997ae277ac7448d89f965da35ce57fd2e6407aeb2e06e",
+    "edge_screen.csv": "6565c820979a144f3192361c6287155d255cc295c5bb91358c2732b6f85c7712",
+    "geometry.json": "2e74165ff18574f8da50db0e4654737ad3b32b4d67ecf8b56c153657a838be32"
+  }
+}

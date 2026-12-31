@@ -1,0 +1,39 @@
+{
+  "components": [
+    "Mobility",
+    "Energy",
+    "Mission"
+  ],
+  "operations": {
+    "Traverse": {
+      "active": [
+        "Mobility",
+        "Energy",
+        "Mission"
+      ]
+    },
+    "RecoverMobility": {
+      "active": [
+        "Mobility",
+        "Energy"
+      ],
+      "observe": {
+        "Mission": "ObserveMode"
+      }
+    },
+    "Recharge": {
+      "active": [
+        "Energy"
+      ]
+    },
+    "DeclareStranded": {
+      "active": [
+        "Mobility",
+        "Energy"
+      ],
+      "observe": {
+        "Mission": "ObserveMode"
+      }
+    }
+  }
+}

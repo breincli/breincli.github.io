@@ -1,0 +1,165 @@
+{
+  "schema": "brein-simb-bridge/factorized-v1",
+  "operations": [
+    {
+      "operation": "Traverse",
+      "decisionParameters": [
+        "dst"
+      ],
+      "contextParameters": [
+        "grade"
+      ],
+      "outcomeParameters": [
+        "outcome"
+      ],
+      "factors": [
+        {
+          "given": [
+            "grade"
+          ],
+          "outcomes": [
+            "outcome"
+          ],
+          "tables": [
+            {
+              "when": [
+                "1"
+              ],
+              "distribution": [
+                {
+                  "values": [
+                    "1"
+                  ],
+                  "probability": 0.005
+                },
+                {
+                  "values": [
+                    "0"
+                  ],
+                  "probability": 0.995
+                }
+              ]
+            },
+            {
+              "when": [
+                "2"
+              ],
+              "distribution": [
+                {
+                  "values": [
+                    "1"
+                  ],
+                  "probability": 0.015
+                },
+                {
+                  "values": [
+                    "0"
+                  ],
+                  "probability": 0.985
+                }
+              ]
+            },
+            {
+              "when": [
+                "3"
+              ],
+              "distribution": [
+                {
+                  "values": [
+                    "1"
+                  ],
+                  "probability": 0.04
+                },
+                {
+                  "values": [
+                    "0"
+                  ],
+                  "probability": 0.96
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "RecoverMobility",
+      "decisionParameters": [],
+      "contextParameters": [
+        "grade"
+      ],
+      "outcomeParameters": [
+        "ok"
+      ],
+      "factors": [
+        {
+          "given": [
+            "grade"
+          ],
+          "outcomes": [
+            "ok"
+          ],
+          "tables": [
+            {
+              "when": [
+                "1"
+              ],
+              "distribution": [
+                {
+                  "values": [
+                    "TRUE"
+                  ],
+                  "probability": 0.5
+                },
+                {
+                  "values": [
+                    "FALSE"
+                  ],
+                  "probability": 0.5
+                }
+              ]
+            },
+            {
+              "when": [
+                "2"
+              ],
+              "distribution": [
+                {
+                  "values": [
+                    "TRUE"
+                  ],
+                  "probability": 0.25
+                },
+                {
+                  "values": [
+                    "FALSE"
+                  ],
+                  "probability": 0.75
+                }
+              ]
+            },
+            {
+              "when": [
+                "3"
+              ],
+              "distribution": [
+                {
+                  "values": [
+                    "TRUE"
+                  ],
+                  "probability": 0.125
+                },
+                {
+                  "values": [
+                    "FALSE"
+                  ],
+                  "probability": 0.875
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

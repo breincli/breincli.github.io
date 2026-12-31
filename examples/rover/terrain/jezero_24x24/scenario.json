@@ -1,0 +1,73 @@
+{
+  "grid": 24,
+  "parcel_side_m": 250.0,
+  "mission_placement": "V11 nominal coordinates preserved for 125 m; for 250 m scaled about original centre by factor two; hypothetical mission sites",
+  "cell_width_m": 10.416666666666666,
+  "cells": 576,
+  "free_cells": 573,
+  "geometric_edges": 2208,
+  "directed_edges": 2166,
+  "obstacle_slope_threshold_deg": 20,
+  "blocked_centres": 3,
+  "disconnected_centres": 0,
+  "removed_directed_edges": 42,
+  "zone_counts": {
+    "1": 123,
+    "2": 310,
+    "3": 140
+  },
+  "manoeuvre_class_counts": {
+    "1": 278,
+    "2": 1224,
+    "3": 664
+  },
+  "base": 460,
+  "chargers": [
+    115,
+    460,
+    475
+  ],
+  "science_order": [
+    219,
+    40,
+    308,
+    391
+  ],
+  "capacity": 200,
+  "reserve": 6,
+  "recovery_energy": 4,
+  "move_energy": 4,
+  "projected_crossing_fraction": 0.48,
+  "represented_move_wh": 28.896,
+  "represented_energy_per_projected_m_wh": 2.774016,
+  "represented_nominal_range_m": 520.8333333333334,
+  "battery_tick_pct": 0.5,
+  "energy_unit_wh": 7.224,
+  "energy_levels": 200,
+  "energy_window_wh": 1444.8,
+  "reference_power_w": 200,
+  "reference_speed_m_h": 91.83,
+  "recovery_equivalent_m": 10,
+  "reserve_fraction": 0.025,
+  "represented_reserve_fraction": 0.03,
+  "represented_recovery_fraction": 0.02,
+  "reference_energy_model": "V13 represented reference: 48% of usable window per 250 m of projected path; no per-edge rounding. Reserve and recovery retain V13 represented physical costs. Original power/speed and surface-length estimates are retained for audit only.",
+  "move_energy_histogram": {
+    "4": 2166
+  },
+  "reference_surface_energy_wh_min": 22.68726785768752,
+  "reference_surface_energy_wh_max": 23.613636363578664,
+  "monitor_percent": 95,
+  "represented_capacity_wh": 1444.8,
+  "represented_reserve_wh": 43.344,
+  "represented_recovery_wh": 28.896,
+  "max_safe_energy": 112,
+  "nominal_mission_witness_actions": 71,
+  "status": "hypothetical stochastic and resource scenarios; measured terrain only",
+  "geometry_sha256": {
+    "terrain.csv": "2ceef53dd394ec15f3f23681d23a74e5a8d248c26458b56a7f6f913433300825",
+    "edges.csv": "63ade285d6f4dd0ef7b372c94df270dd820a156cde391e67dcc0fae59e8a1d62",
+    "edge_screen.csv": "beb1b6d5f85c86d9acabccbda6d22d8888342678ab5156a97fd2056a1805c647",
+    "geometry.json": "46d7d2611d89acfe6ee43ac632bcbde3d58acfe555643ceaed3e8465ed8bb005"
+  }
+}

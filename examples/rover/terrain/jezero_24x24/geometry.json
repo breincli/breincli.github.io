@@ -1,0 +1,33 @@
+{
+  "projected_cell_width_m": 10.416666666666666,
+  "geometric_edges": 2208,
+  "parcel_side_m": 250.0,
+  "centre_projected_m": [
+    2647.8420747193586,
+    1090794.3186701639
+  ],
+  "extent_projected_m": [
+    2522.8420747193586,
+    1090669.3186701639,
+    2772.8420747193586,
+    1090919.3186701639
+  ],
+  "dem_sha256": "9e723a990ef2694474bbc2486039098c885d09b938e70b903d60c15cbf704008",
+  "ortho_sha256": "d423c5c0052352bc0515cf658862ff36f3f2aa45170443b25f12743389423fac",
+  "classification": {
+    "slope_deg": [
+      6,
+      13.5
+    ],
+    "roughness_m": [
+      0.07042025615378986,
+      0.12802473360459293
+    ],
+    "P100": "max over strictly positive area overlap, identical V11 OLS features"
+  },
+  "mission_placement": "V11 nominal coordinates preserved for 125 m; for 250 m scaled about original centre by factor two; hypothetical mission sites",
+  "obstacle_slope_threshold_deg": 20,
+  "rover_screening_radius_m": 2.0180436070610566,
+  "admitted_directed_edges": 2166,
+  "free_cells": 573
+}

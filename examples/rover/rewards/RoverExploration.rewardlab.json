@@ -1,0 +1,31 @@
+{
+  "language": "B",
+  "context": "RewardContext.mch",
+  "goal": "mode = COMPLETE",
+  "rewards": [
+    {
+      "name": "Completion",
+      "expr": "IF post_mode = COMPLETE THEN 1 ELSE 0 END"
+    },
+    {
+      "name": "RiskAverse",
+      "expr": "IF post_mode = LOST THEN -1000 ELSE (IF post_mode = COMPLETE THEN 1000 ELSE 0 END) - 1 - (IF post_mode = BLOCKED THEN 700 ELSE 0 END) END"
+    },
+    {
+      "name": "RiskAvoidance",
+      "expr": "IF post_mode = LOST THEN -10000 ELSE (IF post_mode = COMPLETE THEN 1000 ELSE 0 END) - 1 - (IF post_mode = BLOCKED THEN 3000 ELSE 0 END) END"
+    },
+    {
+      "name": "EnergyAware",
+      "expr": "IF post_mode = LOST THEN -1000 ELSE (IF post_mode = COMPLETE THEN 1000 ELSE 0 END) - 1 - max({0,pre_battery-post_battery}) END"
+    },
+    {
+      "name": "Balanced",
+      "expr": "IF post_mode = LOST THEN -1000 ELSE (IF post_mode = COMPLETE THEN 1000 ELSE 0 END) - 1 - max({0,pre_battery-post_battery}) - (IF post_mode = BLOCKED THEN 700 ELSE 0 END) END"
+    },
+    {
+      "name": "Transverse",
+      "expr": "100*(card(post_visited /\\ INTEGER)-card(pre_visited /\\ INTEGER))-max({0,pre_battery-post_battery})-50*post_incident"
+    }
+  ]
+}

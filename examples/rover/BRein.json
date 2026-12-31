@@ -1,0 +1,50 @@
+{
+  "schema": "brein-project-v1",
+  "name": "RoverExploration",
+  "profiles": {
+    "Intermediaire": "profiles/Intermediaire.simb.json",
+    "Favorable": "profiles/Favorable.simb.json",
+    "Degrade": "profiles/Degrade.simb.json"
+  },
+  "rewardlab": "rewards/RoverExploration.rewardlab.json",
+  "policies": {
+    "Completion": "policies/Completion.properties",
+    "RiskAverse": "policies/RiskAverse.properties",
+    "RiskAvoidance": "policies/RiskAvoidance.properties",
+    "EnergyAware": "policies/EnergyAware.properties",
+    "Balanced": "policies/Balanced.properties",
+    "Transverse": "policies/Transverse.properties"
+  },
+  "exploration": {
+    "maxInitialisations": 10000,
+    "maxOperations": 10000,
+    "checkDeadlocks": false,
+    "checkInvariants": true
+  },
+  "instances": {
+    "decomposed/jezero_12x12": {
+      "composition": "specifications/decomposed/jezero_12x12/Composition.json"
+    },
+    "monolithic/jezero_12x12": {
+      "machine": "specifications/monolithic/jezero_12x12/RoverExploration.mch"
+    },
+    "decomposed/jezero_24x24": {
+      "composition": "specifications/decomposed/jezero_24x24/Composition.json"
+    },
+    "monolithic/jezero_24x24": {
+      "machine": "specifications/monolithic/jezero_24x24/RoverExploration.mch"
+    },
+    "decomposed/jezero_32x32": {
+      "composition": "specifications/decomposed/jezero_32x32/Composition.json"
+    },
+    "monolithic/jezero_32x32": {
+      "machine": "specifications/monolithic/jezero_32x32/RoverExploration.mch"
+    },
+    "decomposed/jezero_48x48": {
+      "composition": "specifications/decomposed/jezero_48x48/Composition.json"
+    },
+    "monolithic/jezero_48x48": {
+      "machine": "specifications/monolithic/jezero_48x48/RoverExploration.mch"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+/* Shared traversal guards and original conditional substitutions.
+   p and m denote the local position and mode variables.
+   No mode-set comprehension is evaluated for a movement.
+   This file declares no state and adds no operation to the MDP. */
+DEFINITIONS
+    TRAVERSE_TARGET(p,m,d) ==
+        (m = MOBILE & d : FREE & p|->d : ADJ);
+    TRAVERSE_PARAMETERS(p,d,g,z) ==
+        (g : 1..3 & g = max({ZONE_RISK(p),ZONE_RISK(d)})
+         & z : 0..1);
+    TRAVERSE_ENABLED(p,m,d,g,z) ==
+        (TRAVERSE_TARGET(p,m,d) & TRAVERSE_PARAMETERS(p,d,g,z));
+    TRAVERSE_ARRIVAL(p,m,d) ==
+        BEGIN
+            p := d ||
+            IF d = BASE THEN
+                CHOICE m := MOBILE OR m := COMPLETE END
+            END
+        END;
+    TRAVERSE_RESULT(p,m,d,z) ==
+        IF z = 0 THEN TRAVERSE_ARRIVAL(p,m,d)
+        ELSE m := BLOCKED
+        END

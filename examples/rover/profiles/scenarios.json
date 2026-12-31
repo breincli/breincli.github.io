@@ -1,0 +1,54 @@
+{
+  "status": "Hypothetical sensitivity scenarios, not empirically calibrated probabilities or electrical costs.",
+  "mobility_profiles": {
+    "Favorable": {
+      "interruption": [
+        0.00125,
+        0.00375,
+        0.01
+      ],
+      "recovery_success": [
+        0.9,
+        0.75,
+        0.5
+      ]
+    },
+    "Intermediaire": {
+      "interruption": [
+        0.0025,
+        0.0075,
+        0.02
+      ],
+      "recovery_success": [
+        0.75,
+        0.5,
+        0.25
+      ]
+    },
+    "Degrade": {
+      "interruption": [
+        0.005,
+        0.015,
+        0.04
+      ],
+      "recovery_success": [
+        0.5,
+        0.25,
+        0.125
+      ]
+    }
+  },
+  "energy": {
+    "capacity_fraction": 0.6,
+    "reference_power_w": 200,
+    "reserve_fraction": 0.025,
+    "monitor_percent": 95,
+    "recovery_equivalent_m": 10,
+    "levels": 200,
+    "projected_crossing_fraction": 0.48,
+    "represented_reserve_fraction": 0.03,
+    "represented_recovery_fraction": 0.02,
+    "reference_energy_model": "V13 represented reference: 48% of usable window per 250 m of projected path; no per-edge rounding. Reserve and recovery retain V13 represented physical costs. Original power/speed and surface-length estimates are retained for audit only."
+  },
+  "interpretation": "Interruption: probability per attempted traverse, indexed by the higher endpoint exposure class (1, 2, 3). Recovery: probability of successful recovery per attempt, indexed by the retained incident class. Same profiles for all four grids. Reference power and energy capacity fraction are engineering scenario assumptions."
+}
