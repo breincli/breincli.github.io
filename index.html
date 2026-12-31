@@ -177,13 +177,14 @@
         including its lib and stdlib directories and the Java
         runtime required by its parser.</li>
         <li>A compatible 64-bit operating system.</li>
-        <li>GTK 4 and librsvg for optional graphical visualization on macOS and Linux.
+        <li>Headless visualization on macOS uses the system libraries;
+        no additional visualization libraries are required. On Linux,
+        it requires the libxml2 runtime.</li>
+        <li>Interactive visualization on macOS and Linux requires GTK 4,
+        librsvg and libxml2. On macOS, these can be installed with
+        <code>brew install gtk4 librsvg libxml2</code>.
         Windows supports headless SVG visualization.</li>
         <li>Linux ARM64 requires a ProB installation compatible with that architecture.</li>
-        <li>The libxml2 runtime for headless visualization on macOS and Linux.
-        On macOS, install it with <code>brew install libxml2</code>;
-        for graphical visualization, also install
-        <code>brew install gtk4 librsvg</code>.</li>
       </ul>
 
       <h3>Installation</h3>
