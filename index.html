@@ -25,10 +25,10 @@
   <section class="hero">
     <div class="container">
       <span class="version">Version 1.1.0</span>
-      <h1>Specification-driven<br>stochastic planning</h1>
+      <h1>Specification-driven stochastic planning</h1>
       <p class="lead">
-        From formal B specifications to explicit Markov decision
-        processes, optimized policies and executable mission strategies.
+        From formal B specifications to Markov decision
+        processes and policy synthesis.
       </p>
       <div class="actions">
         <a class="button" href="#downloads">Download BReinCLI</a>
@@ -39,7 +39,6 @@
 
   <section id="overview" class="container section">
     <p class="eyebrow">Overview</p>
-    <h2>From formal models to mission policies</h2>
     <p>
       BReinCLI is a command-line tool for constructing and solving
       stochastic decision models from specifications written in B.
@@ -95,9 +94,6 @@
     <div class="container">
       <p class="eyebrow">Binary distribution</p>
       <h2>Download BReinCLI 1.1.0</h2>
-      <p>Precompiled executables and a reproducible planetary-rover
-      example. No C compiler or Python environment is required
-      for the supplied example.</p>
 
       <div class="downloads">
         <article>
@@ -152,16 +148,10 @@
           <div><strong>6</strong><small>Mission objectives</small></div>
           <div><strong>2</strong><small>Model representations</small></div>
         </div>
-        <p>
-          Monolithic and decomposed specifications are supplied
-          for grids ranging from 12 × 12 to 48 × 48.
-          Different stochastic profiles and reward expressions
-          can be evaluated without redesigning the rover's
-          admissible behaviour.
-        </p>
         <div class="actions">
+          <a class="button" href="https://github.com/breincli/breincli.github.io/tree/main/examples/rover">Browse B models</a>
           <a class="button" href="assets/rover-models.zip" download>Download B models (.zip)</a>
-          <a href="https://github.com/breincli/breincli.github.io/tree/main/examples/rover">Browse models and README</a>
+          
         </div>
         <p>Includes all eight formal model instances, stochastic profiles,
           reward expressions and configuration files.</p>
@@ -182,7 +172,7 @@
       <h3>Requirements</h3>
       <ul>
         <li>A compatible <a href="https://prob.hhu.de/download/#latest-release">ProB CLI</a>
-        installation (version 1.16.1-final used in the experiments),
+        installation (version 1.16.1-final or 1.16.2),
         including its lib and stdlib directories and the Java
         runtime required by its parser.</li>
         <li>A compatible 64-bit operating system.</li>
@@ -249,16 +239,7 @@ $env:BREIN_THREADS = '7'
           <tr><th>Objectives</th><td>Completion, RiskAverse,
           RiskAvoidance, EnergyAware, Balanced, Transverse</td></tr>
         </table>
-      </div>
-
-      <p>Reuse an exploration for different stochastic profiles,
-      and reuse an imported MDP for different mission objectives.</p>
-
-      <h3>Other B projects</h3>
-      <p>BReinCLI also accepts other compatible B projects.
-      Custom precompiled VisC modules can be supplied through
-      the visualization configuration. B reward expressions
-      do not require a compiled reward plugin.</p>
+      </div>      
     </div>
   </section>
 </main>
@@ -266,10 +247,6 @@ $env:BREIN_THREADS = '7'
 <footer>
   <div class="container">
     <strong>BReinCLI 1.1.0</strong>
-    <p>Specification-driven stochastic planning.</p>
-    <p class="muted">ProB and external libraries remain subject
-    to their respective licenses. Third-party notices are
-    included in the binary distribution.</p>
   </div>
 </footer>
 
