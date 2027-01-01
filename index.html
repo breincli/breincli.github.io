@@ -99,6 +99,7 @@
         <article>
           <h3>macOS</h3>
           <p>Apple Silicon · ARM64</p>
+          <p><a href="#macos-first-launch">macOS first-launch instructions</a></p>
           <a class="button" href="https://github.com/breincli/breincli.github.io/releases/download/v1.1.0/BReinCLI-1.1.0-macos-arm64.tar.gz">Download .tar.gz</a>
         </article>
         <article>
@@ -187,6 +188,26 @@
         These graphical libraries are not needed for browser replays.</li>
         <li>Linux ARM64 requires a ProB installation compatible with that architecture.</li>
       </ul>
+
+      <h3 id="macos-first-launch">macOS: first launch</h3>
+      <p>The macOS binaries use ad-hoc code signing and are not notarized by
+      Apple. Gatekeeper may block them on first launch.</p>
+      <p>Download the archive from the official release and verify its integrity
+      before extracting it:</p>
+      <pre><code>shasum -a 256 BReinCLI-1.1.0-macos-arm64.tar.gz</code></pre>
+      <p>Compare the result with the macOS entry in the published
+      <a href="https://github.com/breincli/breincli.github.io/releases/download/v1.1.0/SHA256SUMS.txt">SHA256SUMS.txt</a>.
+      If the checksums differ, do not run the software. A matching checksum
+      verifies integrity, not the absence of malware.</p>
+      <p>If you trust the release and choose to proceed despite the notarization
+      warning, extract the archive and run these commands from the directory
+      containing the extracted BReinCLI folder:</p>
+      <pre><code>xattr -dr com.apple.quarantine BReinCLI-1.1.0-macos-arm64
+cd BReinCLI-1.1.0-macos-arm64
+./brein --help</code></pre>
+      <p>This removes the quarantine attribute only from the extracted package,
+      including its helper executables, without disabling Gatekeeper system-wide.
+      See <a href="https://support.apple.com/en-us/102445">Apple's security guidance</a>.</p>
 
       <h3>Installation</h3>
       <p>Extract the downloaded archive, open a terminal in the
